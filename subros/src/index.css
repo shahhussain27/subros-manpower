@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dashboard-bg: #f3f4f6;
+  --color-card-bg: #ffffff;
+  --color-chart-blue: #1e3a8a;
+  --color-chart-green: #15803d;
+  --color-chart-yellow: #ca8a04;
+  --color-chart-orange: #ea580c;
+}
+
+body {
+  background-color: #f3f4f6;
+  /* dashboard-bg */
+}
